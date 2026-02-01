@@ -77,6 +77,28 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
+  
+  --font-sans: "Geist", "Geist Fallback";
+  --header-height: 52px;
+  .h-header{
+	height: var(--header-height);
+  }
+  h1{
+	font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+	font-weight: 800;;
+  }
+  h2{
+	font-size: var(--text-3xl);
+	line-height: var(--tw-leading, var(--text-3xl--line-height));
+	font-weight: 600;
+  }
+  p{
+	font-size: var(--text-base);
+	line-height: calc(var(--spacing) * 7);
+  }
+  	
+  
 }
 
 .dark {
@@ -128,3 +150,5 @@
     cursor: pointer;
   }
 }
+
+
