@@ -80,8 +80,12 @@
   
   --font-sans: "Geist", "Geist Fallback";
   --header-height: 52px;
+  --height-page-minus-header: calc(100dvh - var(--header-height));
   .h-header{
 	height: var(--header-height);
+  }
+  .h-page-minus-header{
+	height: var(--height-page-minus-header);
   }
   h1{
 	font-size: var(--text-4xl);
